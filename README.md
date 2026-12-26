@@ -7,11 +7,9 @@ The app supports turn-based play, win detection, draw detection, move history, a
 
 ## 🎥 Demo
 
-Below is a short demo video showcasing the gameplay, including turn-based interaction, win detection, draw detection, and game reset.
+[▶️ Watch the demo video](DEMO_VIDEO_LINK)
 
-https://github.com/DavidTertial/CoopProject/blob/main/TICtac/demo/TicTac%20Demo.mp4
-
-> The demo video is included directly in this repository for easy viewing.
+<!-- TODO: upload the demo (YouTube unlisted, or drag a short clip into this README on GitHub) and replace DEMO_VIDEO_LINK -->
 
 ---
 
